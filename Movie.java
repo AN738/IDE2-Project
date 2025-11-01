@@ -1,4 +1,4 @@
-public class Movie {
+public class Movie extends MediaItem{
     // Private Fields
     private String director;
     private double duration; //Remember in hours
@@ -7,7 +7,7 @@ public class Movie {
 
     //Constructor
     public Movie(String title, String genre, int year, String director, double duration, String ratingCode) {
-        super(title, genre, year);
+        super(title, genre, year); //Calls parent constructor (MediaItem.Java)
         this.director = director;
         this.duration = duration;
         this.ratingCode = ratingCode;
