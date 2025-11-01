@@ -24,5 +24,5 @@ public class Main {
         p.promote();
         System.out.println("Total podcast minutes: " + p.totalContentMinutes());
         System.out.println("Movie age (years): " + m.yearsOld());
-    }
-}
+    }// Ends our Main method
+}// Ends our main class
