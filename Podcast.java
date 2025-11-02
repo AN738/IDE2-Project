@@ -4,6 +4,7 @@ public class Podcast extends MediaItem {
     private int episodes;
     private double avgLength;
 
+
     // Constructor
     public Podcast(String title, String genre, int year, String host, int episodes, double avgLength) {
         super(title, genre, year);
@@ -12,6 +13,49 @@ public class Podcast extends MediaItem {
         this.avgLength = avgLength;
     }//ends our constructor
 
+
     //Public Methods
+    public double totalContentMinutes() {
+        return episodes * avgLength;
+    }
+
+    public void promote() {
+        System.out.println("Check out \"" + getTitle() + "\" hosted by " + host + "!");
+    }
+
+    @Override
+    public void displayDetails() {
+        super.displayDetails();
+        System.out.println("Host: " + host);
+        System.out.println("Episode " + episodes);
+        System.out.println("Avg Length (min): " + avgLength);
+    }
+
+
+    //Getters and Setters
+    public String getHost() {
+        return host;
+    }
+
+    public void setHost(String host) {
+        this.host = host;
+    }
+
+    public int getEpisodes() {
+        return episodes;
+    }
+
+    public void setEpisodes(int episodes) {
+        this.episodes = episodes;
+    }
+
+    public double getAvgLength() {
+        return avgLength;
+    }
+
+    public void setAvgLength(double avgLength) {
+        this.avgLength = avgLength;
+    }
+
 
 }//ends Podcast Class
