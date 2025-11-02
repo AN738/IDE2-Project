@@ -20,15 +20,16 @@ public class Podcast extends MediaItem {
     }
 
     public void promote() {
-        System.out.println("Check out \"" + getTitle() + "\" hosted by " + host + "!");
+        System.out.println("Check out " + host + "'s latest episode of \"" + getTitle() + "\"!");
     }
 
     @Override
     public void displayDetails() {
         super.displayDetails();
         System.out.println("Host: " + host);
-        System.out.println("Episode " + episodes);
+        System.out.println("Episodes: " + episodes);
         System.out.println("Avg Length (min): " + avgLength);
+        System.out.println("-------------------------------");
     }
 
 

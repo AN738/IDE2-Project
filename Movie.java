@@ -25,6 +25,7 @@ public class Movie extends MediaItem{
         System.out.println("Director: " + director);
         System.out.println("Duration (hrs): " + duration);
         System.out.println("Rating Code: " + ratingCode);
+        System.out.println("-------------------------------");
     }
 
 

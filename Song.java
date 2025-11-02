@@ -29,6 +29,7 @@ public class Song extends MediaItem {
         System.out.println("Artist: " + artist);
         System.out.println("length (min): " + length);
         System.out.println("Album: " + album);
+        System.out.println("-------------------------------");
     }
 
 
